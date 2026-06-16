@@ -1,0 +1,209 @@
+@use '@/styles/variables.scss' as *;
+
+.homePage {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #0F6CBD 0%, $color-bg-page 30%);
+  padding-bottom: $spacing-xl;
+}
+
+.banner {
+  padding: $spacing-xl $page-padding $spacing-lg;
+  color: $color-text-white;
+}
+
+.bannerGreeting {
+  font-size: $font-size-xxl;
+  font-weight: $font-weight-bold;
+  margin-bottom: $spacing-xs;
+}
+
+.bannerSubtitle {
+  font-size: $font-size-sm;
+  opacity: 0.8;
+}
+
+.statsGrid {
+  display: flex;
+  gap: $spacing-md;
+  padding: 0 $page-padding;
+  margin-bottom: $spacing-lg;
+}
+
+.quickActions {
+  padding: 0 $page-padding;
+  margin-bottom: $spacing-lg;
+}
+
+.quickGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $spacing-md;
+}
+
+.quickItem {
+  width: calc((100% - 48rpx) / 3);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: $color-bg-card;
+  border-radius: $radius-md;
+  padding: $spacing-lg 0;
+  box-shadow: $shadow-card;
+  transition: all $transition-base;
+
+  &:active {
+    opacity: 0.9;
+    transform: scale(0.97);
+  }
+}
+
+.quickIcon {
+  width: 72rpx;
+  height: 72rpx;
+  border-radius: $radius-md;
+  @include flex-center;
+  margin-bottom: $spacing-sm;
+  font-size: $font-size-xl;
+}
+
+.quickLabel {
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+}
+
+.berthSection {
+  padding: 0 $page-padding;
+  margin-bottom: $spacing-lg;
+}
+
+.berthGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $spacing-sm;
+}
+
+.berthItem {
+  width: calc((100% - 32rpx) / 3);
+  background: $color-bg-card;
+  border-radius: $radius-sm;
+  padding: $spacing-sm;
+  @include flex-center;
+  flex-direction: column;
+  box-shadow: $shadow-card;
+  border: 2rpx solid transparent;
+}
+
+.berthItemEmpty {
+  border-color: $color-berth-empty;
+}
+
+.berthItemOccupied {
+  border-color: $color-berth-docked;
+}
+
+.berthItemReserved {
+  border-color: $color-berth-waiting;
+}
+
+.berthNo {
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  margin-bottom: $spacing-xs;
+}
+
+.berthStatus {
+  font-size: $font-size-xs;
+  padding: 2rpx 12rpx;
+  border-radius: $radius-round;
+}
+
+.berthStatusEmpty {
+  background: $color-ocean-light;
+  color: $color-berth-empty;
+}
+
+.berthStatusOccupied {
+  background: #E8F8EE;
+  color: $color-berth-docked;
+}
+
+.berthStatusReserved {
+  background: $color-price-bg;
+  color: $color-berth-waiting;
+}
+
+.berthVessel {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+  margin-top: $spacing-xs;
+  @include text-ellipsis;
+  max-width: 100%;
+}
+
+.recentSection {
+  padding: 0 $page-padding;
+}
+
+.recentList {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-md;
+}
+
+.recentCard {
+  background: $color-bg-card;
+  border-radius: $radius-md;
+  padding: $spacing-lg;
+  box-shadow: $shadow-card;
+}
+
+.recentHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: $spacing-sm;
+}
+
+.recentVessel {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-medium;
+  color: $color-text-primary;
+}
+
+.recentPrice {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-bold;
+  color: $color-price;
+}
+
+.recentInfo {
+  display: flex;
+  gap: $spacing-lg;
+}
+
+.recentInfoItem {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+.recentStatus {
+  font-size: $font-size-xs;
+  padding: 4rpx 16rpx;
+  border-radius: $radius-round;
+}
+
+.statusBidding {
+  background: $color-ocean-light;
+  color: $color-primary;
+}
+
+.statusMatched {
+  background: #E8F8EE;
+  color: $color-success;
+}
+
+.statusCompleted {
+  background: $color-bg-hover;
+  color: $color-text-tertiary;
+}

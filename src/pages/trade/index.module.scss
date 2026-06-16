@@ -1,0 +1,315 @@
+@use '@/styles/variables.scss' as *;
+
+.tradePage {
+  min-height: 100vh;
+  background: $color-bg-page;
+  padding-bottom: 120rpx;
+}
+
+.tabArea {
+  padding: $spacing-md $page-padding;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: $color-bg-page;
+}
+
+.summaryBar {
+  display: flex;
+  gap: $spacing-md;
+  padding: 0 $page-padding $spacing-md;
+}
+
+.summaryItem {
+  flex: 1;
+  background: $color-bg-card;
+  border-radius: $radius-md;
+  padding: $spacing-md $spacing-lg;
+  box-shadow: $shadow-card;
+}
+
+.summaryLabel {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+  margin-bottom: $spacing-xs;
+}
+
+.summaryValue {
+  font-size: $font-size-xl;
+  font-weight: $font-weight-bold;
+  color: $color-text-primary;
+}
+
+.summaryValueHighlight {
+  color: $color-price;
+}
+
+.catchList {
+  padding: 0 $page-padding;
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-md;
+}
+
+.catchCard {
+  background: $color-bg-card;
+  border-radius: $radius-md;
+  padding: $spacing-lg;
+  box-shadow: $shadow-card;
+}
+
+.catchCardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: $spacing-md;
+}
+
+.catchVessel {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-medium;
+  color: $color-text-primary;
+}
+
+.catchBadge {
+  font-size: $font-size-xs;
+  padding: 4rpx 16rpx;
+  border-radius: $radius-round;
+}
+
+.badgePremium {
+  background: #FFF7E6;
+  color: #D46B08;
+}
+
+.badgeGood {
+  background: #E8F8EE;
+  color: #00B42A;
+}
+
+.badgeNormal {
+  background: $color-ocean-light;
+  color: $color-primary;
+}
+
+.badgeSubstandard {
+  background: #FFECE8;
+  color: $color-error;
+}
+
+.catchBody {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: $spacing-sm;
+}
+
+.catchSpecies {
+  font-size: $font-size-md;
+  color: $color-text-primary;
+  font-weight: $font-weight-medium;
+}
+
+.catchWeight {
+  font-size: $font-size-xl;
+  font-weight: $font-weight-bold;
+  color: $color-price;
+}
+
+.catchWeightUnit {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+  font-weight: $font-weight-normal;
+}
+
+.catchFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.catchMeta {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+.catchReceipt {
+  font-size: $font-size-xs;
+  color: $color-primary;
+}
+
+.tradeCard {
+  background: $color-bg-card;
+  border-radius: $radius-md;
+  padding: $spacing-lg;
+  box-shadow: $shadow-card;
+}
+
+.tradeCardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: $spacing-md;
+}
+
+.tradeTitle {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-medium;
+  color: $color-text-primary;
+}
+
+.tradeStatusTag {
+  font-size: $font-size-xs;
+  padding: 4rpx 16rpx;
+  border-radius: $radius-round;
+}
+
+.tagBidding {
+  background: $color-ocean-light;
+  color: $color-primary;
+}
+
+.tagMatched {
+  background: #E8F8EE;
+  color: $color-success;
+}
+
+.tagCompleted {
+  background: $color-bg-hover;
+  color: $color-text-tertiary;
+}
+
+.tradePriceRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: $spacing-md;
+  padding: $spacing-md;
+  background: $color-bg-page;
+  border-radius: $radius-sm;
+}
+
+.tradePriceLabel {
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+}
+
+.tradePriceValue {
+  font-size: $font-size-xl;
+  font-weight: $font-weight-bold;
+  color: $color-price;
+}
+
+.tradeBidInfo {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+.tradeInfoRow {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: $spacing-sm;
+}
+
+.tradeInfoLabel {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+.tradeInfoValue {
+  font-size: $font-size-sm;
+  color: $color-text-primary;
+}
+
+.vehicleCard {
+  background: $color-bg-card;
+  border-radius: $radius-md;
+  padding: $spacing-lg;
+  box-shadow: $shadow-card;
+}
+
+.vehicleHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: $spacing-md;
+}
+
+.vehiclePlate {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-medium;
+  color: $color-text-primary;
+}
+
+.vehicleStatus {
+  font-size: $font-size-xs;
+  padding: 4rpx 16rpx;
+  border-radius: $radius-round;
+}
+
+.vehicleAvailable {
+  background: #E8F8EE;
+  color: $color-success;
+}
+
+.vehicleLoading {
+  background: $color-ocean-light;
+  color: $color-primary;
+}
+
+.vehicleTransit {
+  background: #FFF7E6;
+  color: $color-warning;
+}
+
+.vehicleDelivered {
+  background: $color-bg-hover;
+  color: $color-text-tertiary;
+}
+
+.vehicleInfo {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: $spacing-sm;
+}
+
+.vehicleInfoLabel {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+.vehicleInfoValue {
+  font-size: $font-size-sm;
+  color: $color-text-primary;
+}
+
+.vehicleTemp {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-bold;
+  color: #2B8AD4;
+}
+
+.fab {
+  position: fixed;
+  right: $page-padding;
+  bottom: 160rpx;
+  width: 112rpx;
+  height: 112rpx;
+  border-radius: $radius-round;
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  @include flex-center;
+  box-shadow: $shadow-float;
+  z-index: 20;
+  transition: all $transition-base;
+
+  &:active {
+    opacity: 0.9;
+    transform: scale(0.95);
+  }
+}
+
+.fabText {
+  color: $color-text-white;
+  font-size: $font-size-xxl;
+  font-weight: $font-weight-bold;
+}

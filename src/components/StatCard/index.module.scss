@@ -1,0 +1,29 @@
+@use '@/styles/variables.scss' as *;
+
+.statCard {
+  @include flex-center;
+  flex-direction: column;
+  background: $color-bg-card;
+  border-radius: $radius-md;
+  padding: $spacing-lg 0;
+  box-shadow: $shadow-card;
+  flex: 1;
+}
+
+.statValue {
+  font-size: $font-size-xxl;
+  font-weight: $font-weight-bold;
+  line-height: 1.2;
+}
+
+.statUnit {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+  margin-top: $spacing-xs;
+}
+
+.statLabel {
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+  margin-top: $spacing-sm;
+}

@@ -1,0 +1,299 @@
+@use '@/styles/variables.scss' as *;
+
+.settlePage {
+  min-height: 100vh;
+  background: $color-bg-page;
+  padding-bottom: $spacing-xl;
+}
+
+.tabArea {
+  padding: $spacing-md $page-padding;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: $color-bg-page;
+}
+
+.summaryCards {
+  display: flex;
+  gap: $spacing-md;
+  padding: 0 $page-padding $spacing-md;
+}
+
+.summaryCard {
+  flex: 1;
+  background: $color-bg-card;
+  border-radius: $radius-md;
+  padding: $spacing-lg;
+  box-shadow: $shadow-card;
+}
+
+.summaryCardLabel {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+  margin-bottom: $spacing-xs;
+}
+
+.summaryCardValue {
+  font-size: $font-size-xl;
+  font-weight: $font-weight-bold;
+  color: $color-text-primary;
+}
+
+.summaryCardValueOrange {
+  color: $color-price;
+}
+
+.summaryCardValueRed {
+  color: $color-error;
+}
+
+.contentList {
+  padding: 0 $page-padding;
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-md;
+}
+
+.settleCard {
+  background: $color-bg-card;
+  border-radius: $radius-md;
+  padding: $spacing-lg;
+  box-shadow: $shadow-card;
+}
+
+.settleCardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: $spacing-md;
+}
+
+.settleTitle {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-medium;
+  color: $color-text-primary;
+}
+
+.settleStatusTag {
+  font-size: $font-size-xs;
+  padding: 4rpx 16rpx;
+  border-radius: $radius-round;
+  white-space: nowrap;
+}
+
+.tagSettled {
+  background: #E8F8EE;
+  color: $color-success;
+}
+
+.tagPending {
+  background: #FFF7E6;
+  color: $color-warning;
+}
+
+.tagOverdue {
+  background: #FFECE8;
+  color: $color-error;
+}
+
+.settleAmountRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: $spacing-md;
+  background: $color-bg-page;
+  border-radius: $radius-sm;
+  margin-bottom: $spacing-md;
+}
+
+.settleAmountLabel {
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+}
+
+.settleAmountValue {
+  font-size: $font-size-xl;
+  font-weight: $font-weight-bold;
+  color: $color-price;
+}
+
+.settleShareRow {
+  display: flex;
+  gap: $spacing-lg;
+  margin-bottom: $spacing-md;
+}
+
+.settleShareItem {
+  flex: 1;
+}
+
+.settleShareLabel {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+  margin-bottom: $spacing-xs;
+}
+
+.settleShareValue {
+  font-size: $font-size-md;
+  font-weight: $font-weight-medium;
+  color: $color-text-primary;
+}
+
+.settleInfoRow {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: $spacing-xs;
+}
+
+.settleInfoLabel {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+.settleInfoValue {
+  font-size: $font-size-sm;
+  color: $color-text-primary;
+}
+
+.arrearCard {
+  background: $color-bg-card;
+  border-radius: $radius-md;
+  padding: $spacing-lg;
+  box-shadow: $shadow-card;
+  border-left: 6rpx solid $color-warning;
+}
+
+.arrearCardOverdue {
+  border-left-color: $color-error;
+}
+
+.arrearHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: $spacing-md;
+}
+
+.arrearBuyer {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-medium;
+  color: $color-text-primary;
+}
+
+.arrearOverdueTag {
+  font-size: $font-size-xs;
+  padding: 4rpx 16rpx;
+  border-radius: $radius-round;
+  background: #FFECE8;
+  color: $color-error;
+  white-space: nowrap;
+}
+
+.arrearNormalTag {
+  font-size: $font-size-xs;
+  padding: 4rpx 16rpx;
+  border-radius: $radius-round;
+  background: #FFF7E6;
+  color: $color-warning;
+  white-space: nowrap;
+}
+
+.arrearProgress {
+  height: 12rpx;
+  background: $color-bg-hover;
+  border-radius: $radius-round;
+  margin-bottom: $spacing-md;
+  overflow: hidden;
+}
+
+.arrearProgressBar {
+  height: 100%;
+  border-radius: $radius-round;
+  background: $color-primary;
+}
+
+.arrearInfoRow {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: $spacing-xs;
+}
+
+.arrearInfoLabel {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+.arrearInfoValue {
+  font-size: $font-size-sm;
+  color: $color-text-primary;
+  font-weight: $font-weight-medium;
+}
+
+.flowCard {
+  background: $color-bg-card;
+  border-radius: $radius-md;
+  padding: $spacing-lg;
+  box-shadow: $shadow-card;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.flowLeft {
+  flex: 1;
+}
+
+.flowType {
+  font-size: $font-size-xs;
+  padding: 4rpx 12rpx;
+  border-radius: $radius-round;
+  margin-bottom: $spacing-sm;
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.flowTypeIncome {
+  background: #E8F8EE;
+  color: $color-success;
+}
+
+.flowTypeExpense {
+  background: #FFECE8;
+  color: $color-error;
+}
+
+.flowTitle {
+  font-size: $font-size-md;
+  font-weight: $font-weight-medium;
+  color: $color-text-primary;
+  margin-bottom: $spacing-xs;
+}
+
+.flowMeta {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+.flowRight {
+  text-align: right;
+}
+
+.flowAmount {
+  font-size: $font-size-xl;
+  font-weight: $font-weight-bold;
+}
+
+.flowAmountIncome {
+  color: $color-success;
+}
+
+.flowAmountExpense {
+  color: $color-error;
+}
+
+.flowTime {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+  margin-top: $spacing-xs;
+}

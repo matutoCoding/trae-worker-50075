@@ -1,0 +1,203 @@
+@use '@/styles/variables.scss' as *;
+
+.marketPage {
+  min-height: 100vh;
+  background: $color-bg-page;
+  padding-bottom: $spacing-xl;
+}
+
+.marketHeader {
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  padding: $spacing-xl $page-padding $spacing-lg;
+  color: $color-text-white;
+}
+
+.marketHeaderTitle {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  margin-bottom: $spacing-md;
+}
+
+.marketHeaderStats {
+  display: flex;
+  gap: $spacing-xl;
+}
+
+.marketHeaderStat {
+  display: flex;
+  flex-direction: column;
+}
+
+.marketHeaderStatValue {
+  font-size: $font-size-xxl;
+  font-weight: $font-weight-bold;
+}
+
+.marketHeaderStatLabel {
+  font-size: $font-size-xs;
+  opacity: 0.8;
+  margin-top: $spacing-xs;
+}
+
+.categorySection {
+  padding: $spacing-lg $page-padding 0;
+}
+
+.categoryScroll {
+  white-space: nowrap;
+  margin-bottom: $spacing-md;
+}
+
+.categoryTab {
+  display: inline-block;
+  padding: $spacing-sm $spacing-lg;
+  font-size: $font-size-md;
+  color: $color-text-secondary;
+  background: $color-bg-card;
+  border-radius: $radius-round;
+  margin-right: $spacing-sm;
+  transition: all $transition-base;
+
+  &:active {
+    opacity: 0.9;
+  }
+}
+
+.categoryTabActive {
+  background: $color-primary;
+  color: $color-text-white;
+}
+
+.priceList {
+  padding: 0 $page-padding;
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-md;
+}
+
+.priceCard {
+  background: $color-bg-card;
+  border-radius: $radius-md;
+  padding: $spacing-lg;
+  box-shadow: $shadow-card;
+}
+
+.priceCardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: $spacing-md;
+}
+
+.priceSpecies {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-medium;
+  color: $color-text-primary;
+}
+
+.priceTrend {
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  padding: 4rpx 16rpx;
+  border-radius: $radius-round;
+  white-space: nowrap;
+}
+
+.trendUp {
+  background: #E8F8EE;
+  color: $color-success;
+}
+
+.trendDown {
+  background: #FFECE8;
+  color: $color-error;
+}
+
+.trendStable {
+  background: $color-bg-hover;
+  color: $color-text-tertiary;
+}
+
+.priceMainRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: $spacing-md;
+}
+
+.priceAvg {
+  font-size: $font-size-xxl;
+  font-weight: $font-weight-bold;
+  color: $color-price;
+}
+
+.priceAvgUnit {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+  font-weight: $font-weight-normal;
+}
+
+.priceChange {
+  font-size: $font-size-md;
+  font-weight: $font-weight-medium;
+}
+
+.priceChangeUp {
+  color: $color-success;
+}
+
+.priceChangeDown {
+  color: $color-error;
+}
+
+.priceRange {
+  display: flex;
+  gap: $spacing-xl;
+  padding: $spacing-md;
+  background: $color-bg-page;
+  border-radius: $radius-sm;
+}
+
+.priceRangeItem {
+  flex: 1;
+}
+
+.priceRangeLabel {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+  margin-bottom: $spacing-xs;
+}
+
+.priceRangeValue {
+  font-size: $font-size-md;
+  font-weight: $font-weight-medium;
+  color: $color-text-primary;
+}
+
+.priceUpdateTime {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+  margin-top: $spacing-sm;
+  text-align: right;
+}
+
+.publishBtn {
+  margin: $spacing-lg $page-padding;
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  border-radius: $radius-button;
+  height: $button-height-md;
+  @include flex-center;
+  box-shadow: $shadow-card;
+  transition: all $transition-base;
+
+  &:active {
+    opacity: 0.9;
+    transform: scale(0.98);
+  }
+}
+
+.publishBtnText {
+  color: $color-text-white;
+  font-size: $font-size-md;
+  font-weight: $font-weight-medium;
+}
